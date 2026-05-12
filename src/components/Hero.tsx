@@ -7,7 +7,7 @@ import { CoffeeSteam, FloatingParticles, LeafDecoration } from "./Decorations";
 export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen bg-coffee-950 overflow-hidden flex items-center justify-center pt-28 lg:pt-0">
-      <FloatingParticles />
+      <FloatingParticles/>
 
       {/* Background Texture */}
       <div className="absolute inset-0 opacity-20 pointer-events-none">
@@ -20,13 +20,13 @@ export default function Hero() {
           className="object-cover"
         />
       </div>
-
+{/* 
       <div className="absolute top-20 right-20 text-coffee-300/20 w-40 h-40 hidden lg:block">
         <CoffeeSteam className="w-full h-full" />
       </div>
       <div className="absolute bottom-20 left-20 text-coffee-300/20 w-40 h-40 hidden lg:block rotate-180">
         <CoffeeSteam className="w-full h-full" />
-      </div>
+      </div> */}
 
       {/* Decorative Leaves */}
       <LeafDecoration className="absolute top-10 left-10 w-32 h-32 text-coffee-400 opacity-20 rotate-45 hidden lg:block" />
@@ -52,7 +52,7 @@ export default function Hero() {
           </motion.span>
           
           <motion.h1
-            className="text-5xl md:text-7xl lg:text-9xl font-serif text-white font-bold leading-tight"
+            className="text-5xl md:text-6xl lg:text-8xl font-serif text-white font-bold leading-tight"
           >
             Brew <span className="text-coffee-400">Buzz</span>
           </motion.h1>
